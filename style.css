@@ -1,0 +1,22 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#e74c3c,#c0392b)}
+.app{width:420px;background:#fff;border-radius:20px;padding:2rem;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+h1{color:#2d3436;margin-bottom:1.5rem}
+.timer-modes{display:flex;gap:.5rem;justify-content:center;margin-bottom:2rem}
+.mode-btn{padding:.5rem 1.2rem;border:2px solid #dfe6e9;border-radius:20px;background:#fff;cursor:pointer;font-size:.9rem;transition:.3s}
+.mode-btn.active{background:#e74c3c;color:#fff;border-color:#e74c3c}
+.timer-circle{position:relative;width:200px;height:200px;margin:0 auto 2rem}
+.timer-circle svg{transform:rotate(-90deg)}
+.timer-bg{fill:none;stroke:#f0f0f0;stroke-width:8}
+.timer-progress{fill:none;stroke:#e74c3c;stroke-width:8;stroke-dasharray:565.48;stroke-dashoffset:0;transition:stroke-dashoffset 1s linear;stroke-linecap:round}
+.timer-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:2.8rem;font-weight:700;color:#2d3436}
+.controls{display:flex;gap:.8rem;justify-content:center;margin-bottom:1.5rem}
+.control-btn{padding:.6rem 1.2rem;border:none;border-radius:8px;background:#f0f0f0;cursor:pointer;font-size:.9rem;transition:.3s}
+.control-btn:hover{background:#e0e0e0}
+.settings{display:flex;gap:1rem;justify-content:center;margin-bottom:1.5rem;flex-wrap:wrap}
+.settings label{font-size:.85rem;color:#636e72;display:flex;align-items:center;gap:.3rem}
+.settings input{width:50px;padding:.3rem;border:1px solid #dfe6e9;border-radius:4px;text-align:center;outline:none}
+.stats{display:flex;gap:2rem;justify-content:center}
+.stat{display:flex;flex-direction:column;align-items:center}
+.stat-num{font-size:1.5rem;font-weight:700;color:#e74c3c}
+.stat span:last-child{font-size:.8rem;color:#636e72}

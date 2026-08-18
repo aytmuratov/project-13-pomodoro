@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <h1>🍅 Pomodoro Timer</h1>
+        <div class="timer-modes">
+            <button class="mode-btn active" onclick="setMode('work')">Focus</button>
+            <button class="mode-btn" onclick="setMode('short')">Short Break</button>
+            <button class="mode-btn" onclick="setMode('long')">Long Break</button>
+        </div>
+        <div class="timer-circle">
+            <svg viewBox="0 0 200 200"><circle class="timer-bg" cx="100" cy="100" r="90"/><circle class="timer-progress" id="timerProgress" cx="100" cy="100" r="90"/></svg>
+            <div class="timer-text" id="timerText">25:00</div>
+        </div>
+        <div class="controls">
+            <button class="control-btn" id="startBtn" onclick="startTimer()">▶ Start</button>
+            <button class="control-btn" onclick="pauseTimer()">⏸ Pause</button>
+            <button class="control-btn" onclick="resetTimer()">🔄 Reset</button>
+        </div>
+        <div class="settings">
+            <label>Focus: <input type="number" id="workMin" value="25" min="1" max="60" onchange="resetTimer()"> min</label>
+            <label>Short: <input type="number" id="shortMin" value="5" min="1" max="30" onchange="resetTimer()"> min</label>
+            <label>Long: <input type="number" id="longMin" value="15" min="1" max="60" onchange="resetTimer()"> min</label>
+        </div>
+        <div class="stats">
+            <div class="stat"><span class="stat-num" id="pomodoroCount">0</span><span>Pomodoros</span></div>
+            <div class="stat"><span class="stat-num" id="totalTime">0m</span><span>Total Focus</span></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
